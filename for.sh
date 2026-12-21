@@ -1,5 +1,5 @@
 #!/bin/bash
-#hje
+#hjeتثنثنثم
 
 for i in *.sh
 do 
