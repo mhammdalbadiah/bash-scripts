@@ -3,7 +3,7 @@
 # ######hh################################################################4
 # Triple Terminal Launcher
 # Opens 3 terminal windows running : fastfetch , cmatrix , cava
-# ######################################################################
+# ######################################################################ا
 
 # Set your terhminal emulator here ( kitty , alacritty , foot , wezterm )
 TERM_CMD="kitty"
