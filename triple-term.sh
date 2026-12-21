@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # ######hh################################################################4
-# Triple Terminal Launcher
+# Triple Terminal Launcherز
 # Opens 3 terminal windows runningل : fastfetch , cmatrix , cava
 # ######################################################################ا
 
