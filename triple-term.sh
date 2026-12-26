@@ -5,7 +5,7 @@
 # Opens 3 terminal windows runningل : fastfetch , cmatrix , cava
 # ######################################################################ا
 
-# Set your terhminal emulator here ( kitty , alacritty , foot , wezterm )
+# Set your terاhminal emulator here ( kitty , alacritty , foot , wezterm )
 TERM_CMD="kitty"
 
 # ######################################################################
